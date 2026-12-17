@@ -43,7 +43,7 @@ copy .env.example .env
 On macOS or Linux use `cp .env.example .env` instead. Then set the values in `.env`:
 
 ```env
-MONGO_URI=mongodb://127.0.0.1:27017/travel-trip-planner
+MONGO_URI= enter your mongo db url
 PORT=5000
 JWT_SECRET=change-me-to-a-long-random-secret
 JWT_EXPIRES_IN=7d
